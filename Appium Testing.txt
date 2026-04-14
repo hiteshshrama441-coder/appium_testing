@@ -1,0 +1,24 @@
+Appium Testing is a type of mobile automation testing used to test mobile applications (Android, iOS, and hybrid apps) automatically instead of manually.
+
+
+
+What is Appium?
+
+Appium is an open-source tool that allows you to automate testing of:
+Android apps
+iOS apps
+Hybrid apps (apps using web + native code)
+
+It works like Selenium WebDriver, but for mobile applications.
+
+
+
+
+How Appium Works
+
+Appium follows a client-server architecture:
+
+1.You write test scripts in java
+2.Appium Server receives commands
+3.It communicates with mobile devices/emulators
+4.Executes actions like click, scroll, type, etc.
